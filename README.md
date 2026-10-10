@@ -26,15 +26,15 @@ The plugin does not move, rename, or copy files on disk. It only stores relation
 
 ![screen](./screens/screen-4.png)
 
-## Installation
+## Installation And Updates
 
-1. Use the standard plugin installation or copy the plugin folder into `wp-content/plugins/`.
-2. Make sure the structure looks like this:
-3. Log in to the WordPress admin panel.
-4. Go to `Plugins`.
-5. Activate `WP Folders`.
-6. After activation open:
-   `Media -> WP Folders`
+1. Download `wp-folders.zip` from the latest [release](https://github.com/Andrusi4ka/WP-Folders/releases).
+2. In WordPress go to `Plugins -> Add New -> Upload Plugin`, upload the zip and activate it.
+3. Open `Media -> Media Folders`. Settings are under `Media -> WP Folders` (administrators only).
+
+Newer versions then appear under `Plugins` like any other update.
+
+To publish a version: raise `Version` in `wp-folders.php` and `WP_Folders_Plugin::VERSION`, `Stable tag` and the changelog in `readme.txt`, commit, then push a tag `vX.Y.Z`. The release workflow builds `wp-folders.zip` and attaches it to the release.
 
 ## What The Plugin Does
 
@@ -137,7 +137,7 @@ The file details modal includes:
 
 ## Settings
 
-The plugin has a separate settings page:
+The plugin has a separate settings page (administrators only):
 
 `Media -> WP Folders`
 
