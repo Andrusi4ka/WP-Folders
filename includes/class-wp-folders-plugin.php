@@ -10,7 +10,7 @@ if (! defined('ABSPATH')) {
 
 final class WP_Folders_Plugin
 {
-	const VERSION  = '8.2.0';
+	const VERSION  = '8.3.0';
 	const NONCE    = 'wpf_nonce';
 	const TAXONOMY = 'wpf_folder';
 	const OPTION_LIBRARY_ACCESS_MODE = 'wpf_library_access_mode';

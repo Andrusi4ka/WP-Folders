@@ -1,3 +1,5 @@
+<img src="docs/icon.svg" width="96" alt="" align="right">
+
 # WP Folders
 
 WP Folders legger til virtuelle mapper og undermapper i WordPress Media Library uten å endre de fysiske filstiene i `uploads`.
@@ -6,25 +8,11 @@ Pluginen flytter, gir nytt navn til eller kopierer ikke filer på disk. Den lagr
 
 ## Screenshots
 
-### Main Library
+![Biblioteket: mapper til venstre, filene i den åpne mappen til høyre](docs/screenshot-library.png)
 
-![screen](./screens/output.gif)
+![Detaljer om en fil: alternativ tekst, tittel, bildetekst, beskrivelse, URL](docs/screenshot-details.png)
 
-### Grid View
-
-![screen](./screens/screen-1.png)
-
-### List View
-
-![screen](./screens/screen-2.png)
-
-### Attachment Modal
-
-![screen](./screens/screen-3.png)
-
-### Settings
-
-![screen](./screens/screen-4.png)
+![Innstillinger: hvor biblioteket åpnes, filer per side og per rad, bildekomprimering](docs/screenshot-settings.png)
 
 ## Installation
 
@@ -187,6 +175,10 @@ Viktige punkter om hvordan pluginen fungerer:
 - Pluginen oppretter ikke egne databaser.
 - Standard WordPress datastrukturer brukes:
   attachments, taxonomy relationships, options.
+
+## Reports to Relevant
+
+Én gang om dagen, og når en av Relevants utvidelser installeres, oppdateres, aktiveres, deaktiveres eller slettes, melder nettstedet fra til Relevant AS: adressen, versjonene av WordPress, PHP og utvidelsen, hvor mange brukere i hver rolle som har tilgang, og rollen (aldri navnet) til den som gjorde endringen. Relevant kan be nettstedet om en rapport eller om å oppdatere utvidelsen. Hele listen står i [README.md](README.md#reports-to-relevant).
 
 ## What Happens If The Plugin Is Removed
 

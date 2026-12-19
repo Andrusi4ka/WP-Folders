@@ -1,3 +1,5 @@
+<img src="docs/icon.svg" width="96" alt="" align="right">
+
 # WP Folders
 
 WP Folders додає віртуальні папки та підпапки для WordPress Media Library без зміни фізичних шляхів до файлів у `uploads`.
@@ -6,25 +8,11 @@ WP Folders додає віртуальні папки та підпапки дл
 
 ## Screenshots
 
-### Main Library
+![Бібліотека: ліворуч папки, праворуч файли відкритої папки](docs/screenshot-library.png)
 
-![screen](./screens/output.gif)
+![Деталі файлу: альтернативний текст, назва, підпис, опис, URL](docs/screenshot-details.png)
 
-### Grid View
-
-![screen](./screens/screen-1.png)
-
-### List View
-
-![screen](./screens/screen-2.png)
-
-### Attachment Modal
-
-![screen](./screens/screen-3.png)
-
-### Settings
-
-![screen](./screens/screen-4.png)
+![Налаштування: де відкривається бібліотека, скільки файлів на сторінці й у рядку, стиснення зображень](docs/screenshot-settings.png)
 
 ## Installation
 
@@ -187,6 +175,10 @@ WP Folders підтримує:
 - Плагін не створює власних таблиць у базі даних.
 - Для зберігання структури використовуються стандартні WordPress data structures:
   attachments, taxonomy relationships, options.
+
+## Reports to Relevant
+
+Раз на день, а також коли якийсь плагін Relevant встановлено, оновлено, увімкнено, вимкнено чи видалено, сайт повідомляє Relevant AS свою адресу, версії WordPress, PHP і плагіна, скільки користувачів кожної ролі мають доступ, і роль (ніколи не ім'я) того, хто зробив зміну. Relevant може попросити сайт надіслати звіт або оновити плагін. Повний перелік є в [README.md](README.md#reports-to-relevant).
 
 ## What Happens If The Plugin Is Removed
 

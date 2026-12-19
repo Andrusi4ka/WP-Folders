@@ -1,4 +1,4 @@
-# Publishes a release with wp-folders.zip for every "vX.Y.Z" tag; sites with
+# Publishes a release with wp-folders.zip and update.json for every "vX.Y.Z" tag; sites with
 # the plugin then see the update (wp-folders.php: wp_folders_updates()).
 name: Release
 
@@ -30,7 +30,17 @@ jobs:
       - name: Build wp-folders.zip
         run: git archive --format=zip --prefix=wp-folders/ -o wp-folders.zip HEAD
 
+      # What the sites read to see the update (instead of GitHub's API, which
+      # allows few requests): no release without it.
+      - name: Build update.json
+        run: |
+          php .github/update-json.php > update.json
+          jq -e --arg version "${GITHUB_REF_NAME#v}" '.version == $version and (.sections.changelog | contains($version)) and (.download_url | endswith("/v" + $version + "/wp-folders.zip"))' update.json
+
       - uses: softprops/action-gh-release@v2
         with:
-          files: wp-folders.zip
+          files: |
+            wp-folders.zip
+            update.json
+          fail_on_unmatched_files: true
           generate_release_notes: true

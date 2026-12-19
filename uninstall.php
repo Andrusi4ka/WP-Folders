@@ -48,3 +48,7 @@ delete_option('wpf_image_compression_quality');
 delete_option('wpf_folder_children'); // WordPress's cache of the folder hierarchy.
 delete_transient('wpf_media_library_size');
 delete_site_option('external_updates-wp-folders');
+
+// Tells the centre that the plugin is gone (beacon/README.md).
+require_once __DIR__ . '/beacon/load.php';
+Relevant_Beacon_Loader::uninstall( 'wp-folders' );

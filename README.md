@@ -1,3 +1,5 @@
+<img src="docs/icon.svg" width="96" alt="" align="right">
+
 # WP Folders
 
 WP Folders adds virtual folders and subfolders to the WordPress Media Library without changing the physical file paths in `uploads`.
@@ -6,25 +8,11 @@ The plugin does not move, rename, or copy files on disk. It only stores relation
 
 ## Screenshots
 
-### Main Library
+![The library: folders on the left, the files of the open folder on the right](docs/screenshot-library.png)
 
-![screen](./screens/output.gif)
+![A file's details: alt text, title, caption, description, its URL](docs/screenshot-details.png)
 
-### Grid View
-
-![screen](./screens/screen-1.png)
-
-### List View
-
-![screen](./screens/screen-2.png)
-
-### Attachment Modal
-
-![screen](./screens/screen-3.png)
-
-### Settings
-
-![screen](./screens/screen-4.png)
+![Settings: where the library opens, files per page and per row, image compression](docs/screenshot-settings.png)
 
 ## Installation And Updates
 
@@ -34,7 +22,7 @@ The plugin does not move, rename, or copy files on disk. It only stores relation
 
 Newer versions then appear under `Plugins` like any other update.
 
-To publish a version: raise `Version` in `wp-folders.php` and `WP_Folders_Plugin::VERSION`, `Stable tag` and the changelog in `readme.txt`, commit, then push a tag `vX.Y.Z`. The release workflow builds `wp-folders.zip` and attaches it to the release.
+To publish a version: raise `Version` in `wp-folders.php` and `WP_Folders_Plugin::VERSION`, `Stable tag` and the changelog in `readme.txt`, commit, then push a tag `vX.Y.Z`. The release workflow builds `wp-folders.zip` and `update.json` (`.github/update-json.php`) and attaches both to the release. Sites read `update.json`, not GitHub's API, which allows only 60 requests an hour from one server. A git working copy is never offered updates.
 
 ## What The Plugin Does
 
@@ -187,6 +175,12 @@ Important points about how the plugin works:
 - The plugin does not create its own database tables.
 - Standard WordPress data structures are used to store the structure:
   attachments, taxonomy relationships, options.
+
+## Reports to Relevant
+
+Once a day, and when one of Relevant's plugins is installed, updated, activated, deactivated or deleted, the site tells Relevant AS its address, its WordPress and PHP versions, the plugin's version and the newer one WordPress offers, how many users of each role have access, and the role (never the name) of the user behind the change; also what the plugin says of itself: its description, author, requirements, latest changes and the pictures of its README. This is how Relevant knows where a fix is needed. Relevant can ask the site to report or to update the plugin. Nothing runs on the site's own pages.
+
+See [beacon/README.md](beacon/README.md).
 
 ## What Happens If The Plugin Is Removed
 
